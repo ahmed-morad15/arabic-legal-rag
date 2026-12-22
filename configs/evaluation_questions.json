@@ -1,0 +1,134 @@
+[
+  {
+    "id": "contract_termination_ar_001",
+    "question": "ما الذي يجوز للدائن فعله إذا لم ينفذ الطرف الآخر التزامه في عقد ملزم للجانبين؟",
+    "expected_article_numbers": [
+      157
+    ],
+    "language": "ar",
+    "status": "source_pdf_heading_verified",
+    "topic": "contract_remedies",
+    "source_pdf_page": 18
+  },
+  {
+    "id": "contract_automatic_rescission_ar_001",
+    "question": "هل يجوز الاتفاق على فسخ العقد تلقائيا عند عدم تنفيذ الالتزامات دون حكم قضائي؟",
+    "expected_article_numbers": [
+      158
+    ],
+    "language": "ar",
+    "status": "source_pdf_heading_verified",
+    "topic": "contract_remedies",
+    "source_pdf_page": 18
+  },
+  {
+    "id": "impossibility_reciprocal_ar_001",
+    "question": "ماذا يحدث للعقد والالتزامات المقابلة إذا أصبح تنفيذ أحد الالتزامات مستحيلا؟",
+    "expected_article_numbers": [
+      159
+    ],
+    "language": "ar",
+    "status": "source_pdf_heading_verified",
+    "topic": "contract_remedies",
+    "source_pdf_page": 18
+  },
+  {
+    "id": "effects_of_rescission_ar_001",
+    "question": "ما أثر فسخ العقد على ما أداه كل طرف قبل الفسخ؟",
+    "expected_article_numbers": [
+      160
+    ],
+    "language": "ar",
+    "status": "source_pdf_heading_verified",
+    "topic": "contract_remedies",
+    "source_pdf_page": 18
+  },
+  {
+    "id": "withholding_performance_ar_001",
+    "question": "متى يحق لكل متعاقد الامتناع عن تنفيذ التزامه إذا لم ينفذ الطرف الآخر التزامه؟",
+    "expected_article_numbers": [
+      161
+    ],
+    "language": "ar",
+    "status": "source_pdf_heading_verified",
+    "topic": "contract_remedies",
+    "source_pdf_page": 18
+  },
+  {
+    "id": "contract_binding_force_ar_001",
+    "question": "هل يجوز لأحد طرفي العقد تعديله أو نقضه بإرادته المنفردة؟",
+    "expected_article_numbers": [
+      147
+    ],
+    "language": "ar",
+    "status": "source_pdf_heading_verified",
+    "topic": "contract_rules",
+    "source_pdf_page": 16
+  },
+  {
+    "id": "good_faith_contract_ar_001",
+    "question": "كيف يجب تنفيذ العقد وفقا للقانون ومبدأ حسن النية؟",
+    "expected_article_numbers": [
+      148
+    ],
+    "language": "ar",
+    "status": "source_pdf_heading_verified",
+    "topic": "contract_rules",
+    "source_pdf_page": 16
+  },
+  {
+    "id": "tort_liability_ar_001",
+    "question": "ما القاعدة القانونية للمسؤولية عن الخطأ الذي يسبب ضررا للغير؟",
+    "expected_article_numbers": [
+      163
+    ],
+    "language": "ar",
+    "status": "source_pdf_heading_verified",
+    "topic": "tort",
+    "source_pdf_page": 19
+  },
+  {
+    "id": "undue_payment_ar_001",
+    "question": "هل يجب على من تسلم مالا على سبيل الوفاء وهو غير مستحق له أن يرده؟",
+    "expected_article_numbers": [
+      181
+    ],
+    "language": "ar",
+    "status": "source_pdf_heading_verified",
+    "topic": "unjust_enrichment",
+    "source_pdf_page": 22
+  },
+  {
+    "id": "mandatory_enforcement_ar_001",
+    "question": "هل يجوز تنفيذ الالتزام جبرا على المدين؟",
+    "expected_article_numbers": [
+      199
+    ],
+    "language": "ar",
+    "status": "source_pdf_heading_verified",
+    "topic": "enforcement",
+    "source_pdf_page": 24
+  },
+  {
+    "id": "creditor_general_security_ar_001",
+    "question": "ما الضمان العام المقرر للدائنين للوفاء بديونهم؟",
+    "expected_article_numbers": [
+      234
+    ],
+    "language": "ar",
+    "status": "source_pdf_heading_verified",
+    "topic": "creditor_remedies",
+    "source_pdf_page": 29
+  },
+  {
+    "id": "right_of_retention_ar_001",
+    "question": "متى يجوز للمدين حبس الشيء وعدم رده حتى يستوفي حقا مرتبطا به؟",
+    "expected_article_numbers": [
+      246
+    ],
+    "language": "ar",
+    "status": "source_pdf_heading_verified",
+    "topic": "creditor_remedies",
+    "source_pdf_page": 31
+  }
+]

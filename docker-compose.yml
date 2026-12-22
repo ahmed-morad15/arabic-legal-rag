@@ -1,0 +1,10 @@
+services:
+  legal-rag-api:
+    build: .
+    ports:
+      - "8000:8000"
+    env_file:
+      - .env
+    volumes:
+      - ./data/processed/chroma_db:/app/data/processed/chroma_db
+    restart: unless-stopped
